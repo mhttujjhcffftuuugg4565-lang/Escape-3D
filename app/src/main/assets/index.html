@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <title>غرفة الأسرار</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <section id="menu" class="screen active">
+      <div class="stars"></div>
+      <div class="hero">
+        <div class="seal"><span>?</span></div>
+        <p class="eyebrow">لغز الهروب الثالث الأبعاد</p>
+        <h1>غرفة الأسرار</h1>
+        <p class="subtitle">استخرج المفاتيح وافتح أبواب الخمسة قبل نفاد الوقت</p>
+      </div>
+      <div class="menu-actions">
+        <button id="continueBtn" class="primary">ابدأ المغامرة</button>
+        <button id="resetBtn" class="secondary">إعادة البداية</button>
+      </div>
+    </section>
+
+    <section id="game" class="screen">
+      <header class="topbar">
+        <button id="backBtn" class="icon-btn" aria-label="العودة">‹</button>
+        <div class="level-info">
+          <span id="levelLabel">المستوى 1</span>
+          <div class="progress"><div id="progressBar"></div></div>
+        </div>
+        <div id="timer" class="timer">02:00</div>
+      </header>
+
+      <div class="scene">
+        <div class="ceiling"></div>
+        <div class="room">
+          <div class="wall wall-left"></div>
+          <div class="wall wall-right"></div>
+          <div class="back-wall">
+            <div id="clue" class="clue"></div>
+            <div class="door">
+              <div class="door-panel"></div>
+              <div class="lock"><span id="lockIcon">◉</span></div>
+            </div>
+          </div>
+          <div class="floor"></div>
+        </div>
+      </div>
+
+      <div class="puzzle-card">
+        <p id="prompt" class="prompt"></p>
+        <div id="puzzle" class="puzzle"></div>
+        <p id="message" class="message" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="win" class="screen">
+      <div class="win-seal">✓</div>
+      <p class="eyebrow">تمت المهمة</p>
+      <h1>هربت من الغرفة</h1>
+      <p id="winText" class="subtitle"></p>
+      <button id="playAgainBtn" class="primary">العب مرة أخرى</button>
+    </section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
